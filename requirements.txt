@@ -1,0 +1,32 @@
+# Alphalens Factor Analysis Framework Requirements
+
+# Core packages
+pandas>=1.3.0
+numpy>=1.19.0
+scipy>=1.7.0
+matplotlib>=3.3.0
+seaborn>=0.11.0
+statsmodels>=0.12.0
+scikit-learn>=0.24.0
+
+# Data sources
+yfinance>=0.1.70
+pandas-datareader>=0.9.0
+
+# Performance analysis
+empyrical>=0.5.0
+
+# Interactive analysis
+jupyter>=1.0.0
+ipython>=7.0.0
+
+# Utilities
+tqdm>=4.50.0
+requests>=2.25.0
+
+# Optional packages (install separately if needed)
+# alphalens-reloaded>=0.4.0
+# pyfolio-reloaded>=0.9.0
+# plotly>=5.0.0
+# QuantLib-Python>=1.26
+# zipline-reloaded>=2.2.0
